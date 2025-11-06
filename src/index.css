@@ -1,0 +1,58 @@
+body {
+  margin: 25px 50px 75px 100px;
+  font-family: -apple-system,system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: #f8fafc; 
+  color: #1f2937;
+  line-height: 1.6;
+}
+.main-title{
+  text-align: center;
+  color: #1d4ed8;
+}
+
+
+.solid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.tool-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+.tool-card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease-in-out;
+}
+
+
+.tool-card h2 {
+  color: #1d4ed8; 
+  margin-bottom: 8px;
+}
+
+.tool-card p {
+  color: #374151; 
+  margin-bottom: 12px;
+}
+
+.tool-card a {
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+
+.tool-card a:hover {
+  background: #1e40af;
+}
+
+
+
+
